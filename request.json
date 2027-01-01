@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "3f0b8871-8cbd-42cf-b47e-926599a04535",
+  "repository": "kimkimrh2000-bit/tigx_ex-tig-20270101-1654-3f0b88",
+  "sourceCommit": "2db4040bd65af40b5b50e6c626d0d6a47271db1a",
+  "request": {
+    "title": "Create a Professor-Facing Survey of World Models in AI",
+    "requestCategory": "docs",
+    "scope": "Create a presentation for professors surveying world models in AI. The project currently contains only problem.md, which describes a balanced-substring programming problem and has no presentation-related files or configuration. Assumption: add the presentation as a new PowerPoint file; confirm the preferred filename and format if the output format is not otherwise specified.",
+    "acceptanceChecks": [
+      "A presentation file is included in the project.",
+      "The presentation surveys world models in AI and is suitable for an audience of professors."
+    ],
+    "aiRequirement": {
+      "provider": "codex",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "source": "declared"
+    },
+    "rewardTig": "0",
+    "rewardMultiplier": "1",
+    "executionDeadlineAt": "2027-01-02T16:54:05.042Z",
+    "originalRequest": "Create a presentation for professors surveying world models in AI. The project currently contains only problem.md, which describes a balanced-substring programming problem and has no presentation-related files or configuration. Assumption: add the presentation as a new PowerPoint file; confirm the preferred filename and format if the output format is not otherwise specified.",
+    "context": "Project folder: tigx_ex. Git: branch main at 2db4040; 0 changed and 0 new file(s) not yet committed. Tracked files: 1. Top level: problem.md.",
+    "completedWork": "Recent commits: \"TIG #fcb63181: Create one coding algorithm problem for the worker to solve\"; \"Initialize project for Tokenisgold\".",
+    "constraints": [],
+    "setupSteps": [
+      "No install command or README was found in the project; confirm whether any setup is needed."
+    ],
+    "testSteps": [
+      "Review the presentation file to confirm it opens and covers a professor-facing survey of world models in AI."
+    ]
+  },
+  "layout": "tree"
+}
